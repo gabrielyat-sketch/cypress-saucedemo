@@ -1,0 +1,1 @@
+// archivo de soporte de Cypress
